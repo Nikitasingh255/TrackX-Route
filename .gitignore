@@ -1,0 +1,10 @@
+bin/
+obj/
+node_modules/
+dist/
+out-tsc/
+.angular/
+.dotnet/
+*.user
+*.suo
+.DS_Store

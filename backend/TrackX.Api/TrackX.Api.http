@@ -1,0 +1,53 @@
+@baseUrl = http://localhost:5000
+@token = paste-jwt-token-here
+
+### Login seeded admin
+POST {{baseUrl}}/api/auth/login
+Content-Type: application/json
+
+{
+  "email": "admin@trackx.com",
+  "password": "Admin@12345"
+}
+
+### Signup
+POST {{baseUrl}}/api/auth/signup
+Content-Type: application/json
+
+{
+  "name": "Admin",
+  "email": "admin2@trackx.com",
+  "password": "Admin@12345",
+  "confirmPassword": "Admin@12345",
+  "role": "Admin"
+}
+
+### Dashboard
+GET {{baseUrl}}/api/dashboard
+Authorization: Bearer {{token}}
+
+### Routes
+GET {{baseUrl}}/api/routes
+Authorization: Bearer {{token}}
+
+### Vehicles
+GET {{baseUrl}}/api/vehicles
+Authorization: Bearer {{token}}
+
+### Assignments
+GET {{baseUrl}}/api/assignments
+Authorization: Bearer {{token}}
+
+### GPS location update
+POST {{baseUrl}}/api/vehicle-location/update
+Authorization: Bearer {{token}}
+Content-Type: application/json
+
+{
+  "vehicleId": 1,
+  "latitude": 28.6139,
+  "longitude": 77.209,
+  "speed": 42,
+  "ignitionStatus": true,
+  "gpsTime": "2026-07-01T10:00:00Z"
+}
