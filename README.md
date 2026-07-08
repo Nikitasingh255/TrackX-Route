@@ -1,6 +1,6 @@
 # TrackX Route and Vehicle Management System
 
-Full-stack route and fleet management system built with Angular, ASP.NET Core Web API, Entity Framework Core, JWT authentication, and MySQL.
+Full-stack route compliance project built with Angular, ASP.NET Core Web API, Entity Framework Core, JWT authentication, and MySQL.
 
 ## Project Structure
 
